@@ -3,6 +3,7 @@
 Projeto em Python para praticar previsão. A ideia veio do meu trabalho com planejamento: saber quantos casos vão entrar nos próximos dias ajuda a montar a escala da equipe.
 
 Os dados são fictícios, criados pelo `gerar\_dados.py`.
+![Projeção do mês](imagens/projecao_mes.png)
 
 ## O que eu fiz
 
@@ -17,7 +18,7 @@ Para saber qual era a melhor, o código volta no tempo e prevê cada semana só 
 
 ## Resultado
 
-!\[Erro de cada método](imagens/erro\_por\_metodo.png)
+![Erro de cada método](imagens/erro_por_metodo.png)
 
 |Produto|Melhor método|Erro no teste|
 |-|-|-|
